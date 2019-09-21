@@ -1,4 +1,4 @@
-### .NET Core
+### Development platform
 
 To run the API you need to install [.NET Core](https://dotnet.microsoft.com/).
 
@@ -7,6 +7,18 @@ To run the API you need to install [.NET Core](https://dotnet.microsoft.com/).
 API uses [Amazon S3](https://aws.amazon.com/s3/) to store the image files.
 
 You need to have an AWS account and create a bucket.
+
+### Event bus
+
+API uses [RabbitMQ](https://www.rabbitmq.com) for asynchronous messaging strategy.
+
+You need to install and configure the RabbitMQ.
+
+### Error tracking
+
+API sends logs to [Sentry](https://sentry.io) when exceptions are thrown.
+
+You need to have a Sentry account and create a project to get the DSN.
 
 ### OS native dependencies
 
