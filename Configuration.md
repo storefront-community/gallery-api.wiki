@@ -2,7 +2,7 @@
 
 You can configure the API using a configuration file or a environment file.
 
-See the following examples and make the appropriate changes to match your use case.
+Refer to the following examples and make the appropriate changes to match your use case.
 
 ### Configuration file
 
