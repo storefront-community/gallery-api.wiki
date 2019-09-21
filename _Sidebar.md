@@ -5,7 +5,7 @@ _**Overview**_
 
 _**Run on server**_
 
-* [[Prerequisites]]
+* [[Requirements]]
 * [[Configuration]]
 * [[Debug locally]]
 
