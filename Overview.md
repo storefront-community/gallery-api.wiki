@@ -1,7 +1,7 @@
 ## Gallery API
 
 The Gallery API is a microservice for storing and serving dish pictures of a restaurant over the Internet.
-These pictures can be served in a few different sizes.
+These pictures may appear in a few different sizes.
 
 ### Image display
 
