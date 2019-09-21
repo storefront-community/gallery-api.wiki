@@ -22,7 +22,7 @@ Create a configuration file `appsettings.json` at project root directory .
     }
   },
   "RabbitMQ": {
-    "Host": "amqp://user:pass@hostName:port/vhost",
+    "Host": "amqp://user:pass@hostname:port/vhost",
     "Exchange": "StorefrontCommunity"
   },
   "Sentry": {
