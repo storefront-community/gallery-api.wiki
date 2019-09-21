@@ -5,7 +5,7 @@ These pictures may appear in a few different sizes.
 
 ### Image display
 
-The API always serves JPEG images with a few display options.
+API always serves JPEG images with a few display options.
 
 | Display   | Resolution | Quality | DPI | Average | Purpose                                    |
 | --------- | ---------- | ------- | --- | ------- | ------------------------------------------ |
