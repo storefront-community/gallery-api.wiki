@@ -12,8 +12,8 @@ Create a configuration file `appsettings.json` at project root directory .
 {
   "AllowedHosts": "*",
   "JWT": {
-    "Issuer": "http://api.localhost/",
-    "Audience": "http://client.localhost/",
+    "Issuer": "http://api.example/",
+    "Audience": "http://client.example/",
     "Secret": ""
   },
   "Logging": {
