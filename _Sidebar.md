@@ -6,8 +6,8 @@ _**Overview**_
 
 _**Run on server**_
 
+* [[Prerequisites]]
 * [[Configuration]]
-* [[Dependencies]]
 * [[Debug locally]]
 
 _**Run Docker container**_
