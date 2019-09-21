@@ -1,8 +1,11 @@
-[[Home]]
+_**Welcome**_
 
-_**Documentation**_
+* [[Home]]
 * [[Overview]]
 * [[Technologies]]
+
+_**Running**_
+
 * [[Configuration]]
 * [[Docker image]]
 * [[Debug locally]]
