@@ -4,7 +4,7 @@ This area includes documentation about the Gallery API.
 
 ### Get started
 
-To learn how to set up and run the API, please use the sidebar navigation on the right to read the topics.
+To learn how to set up and run the API, please read the topics listed in the right sidebar.
 
 ### API documentation
 
