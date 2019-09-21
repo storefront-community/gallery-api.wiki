@@ -1,6 +1,7 @@
 [[Home]]
 
-_**Docs**_
+_**Documentation**_
 * [[Overview]]
-* [[Quick Start]]
-* [[Basic Concepts]]
+* [[Technologies]]
+* [[Docker image]]
+* [[Debug locally]]
