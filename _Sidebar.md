@@ -7,5 +7,6 @@ _**Overview**_
 _**Running**_
 
 * [[Configuration]]
+* [[Dependencies]]
 * [[Docker image]]
 * [[Debug locally]]
