@@ -4,9 +4,12 @@ _**Overview**_
 * [[Basic concepts]]
 * [[Technologies]]
 
-_**Running**_
+_**Run on server**_
 
 * [[Configuration]]
 * [[Dependencies]]
-* [[Docker image]]
 * [[Debug locally]]
+
+_**Run Docker container**_
+
+* [[Docker image]]
