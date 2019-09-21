@@ -17,7 +17,7 @@ The `thumbnail` is automatically generated whenever the `standard` image size is
 
 ### Image upload
 
-API accepts images up to 5 MB in size. All images are optimized to 72 DPI on the fly. In addition, images will be resized when saved at a higher resolution than expected by the display option.
+API accepts images up to 5 MB in size. All images are optimized to 72 DPI on the fly. In addition, images will be resized when saved at a higher resolution to fit the display option.
 
 ### Image types
 
