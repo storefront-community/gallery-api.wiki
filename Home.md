@@ -2,4 +2,10 @@
 
 This area includes documentation about the Gallery API.
 
-Please use the **Sidebar** navigation to the right to move around.
+### Get started
+
+To learn how to set up and run the API, please use the sidebar navigation on the right to read the topics.
+
+### API documentation
+
+API documentation written with Swagger and available at the root URL (no route prefix).
