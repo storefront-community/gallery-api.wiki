@@ -21,4 +21,4 @@ API accepts images up to 5 MB in size. All images are optimized to 72 DPI on the
 
 ### Image types
 
-The API only supports images in JPEG or PNG format. Any other type will be rejected.
+The API only supports images in JPG or PNG format. Any other type will be rejected.
