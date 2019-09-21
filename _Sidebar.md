@@ -2,6 +2,7 @@ _**Overview**_
 
 * [[Home]]
 * [[Basic concepts]]
+* [[API documentation]]
 
 _**Run on server**_
 
