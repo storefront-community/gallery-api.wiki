@@ -1,14 +1,14 @@
-_**Overview**_
+**Overview**
 
 * [[Home]]
 * [[Basic concepts]]
 
-_**Run on server**_
+**Run on server**
 
 * [[Requirements]]
 * [[Configuration]]
 * [[Debug locally]]
 
-_**Run Docker container**_
+**Run Docker container**
 
 * [[Docker image]]
