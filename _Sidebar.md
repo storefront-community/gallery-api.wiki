@@ -1,5 +1,3 @@
-**Contents**
-
 * [[Home]]
 * [[Basic concepts]]
 * [[Requirements]]
