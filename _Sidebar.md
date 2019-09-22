@@ -2,10 +2,10 @@
 
 * [[Home]]
 * [[Basic concepts]]
+* [[Requirements]]
 
 **Run on server**
 
-* [[Requirements]]
 * [[Configuration]]
 * [[Debug locally]]
 
