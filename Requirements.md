@@ -6,7 +6,7 @@ To run the API you need to install [.NET Core](https://dotnet.microsoft.com/).
 
 API uses [Amazon S3](https://aws.amazon.com/s3/) to store the image files.
 
-You need to have an AWS account and create a bucket.
+You need to have an AWS account and create an S3 bucket.
 
 ### Event bus
 
