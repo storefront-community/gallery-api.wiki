@@ -30,7 +30,7 @@ Create a configuration file `appsettings.json` at project root directory .
   "RabbitMQ": {
     "Host": "amqp://user:pass@hostname:port/vhost",
     "Exchange": "storefront-community.exchange",
-    "QueueName": "gallery.queue",
+    "Queue": "gallery.queue",
   },
   "Sentry": {
     "Dsn": "",
@@ -59,7 +59,7 @@ Storefront_Gallery_JWT__Secret=""
 Storefront_Gallery_Logging_LogLevel__Default="Warning"
 Storefront_Gallery_RabbitMQ__Host="amqp://user:pass@hostname:port/vhost"
 Storefront_Gallery_RabbitMQ__Exchange="storefront-community.exchange"
-Storefront_Gallery_RabbitMQ__QueueName="gallery.queue"
+Storefront_Gallery_RabbitMQ__Queue="gallery.queue"
 Storefront_Gallery_Sentry__Dsn=""
 Storefront_Gallery_Sentry__IncludeRequestPayload="true"
 Storefront_Gallery_Sentry__IncludeActivityData="true"
