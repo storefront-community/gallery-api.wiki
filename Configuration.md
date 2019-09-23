@@ -11,6 +11,12 @@ Create a configuration file `appsettings.json` at project root directory .
 ```json
 {
   "AllowedHosts": "*",
+  "AmazonS3": {
+    "AccessKeyId": "",
+    "SecretAccessKey": "",
+    "BucketName": "",
+    "Region": ""
+  },
   "JWT": {
     "Issuer": "http://api.example/",
     "Audience": "http://client.example/",
@@ -43,6 +49,10 @@ In case you are running the API as a service on Linux using `systemd`, you can c
 
 ```bash
 Storefront_Gallery__AllowedHosts="*"
+Storefront_Gallery_AmazonS3__AccessKeyId=""
+Storefront_Gallery_AmazonS3__SecretAccessKey=""
+Storefront_Gallery_AmazonS3__BucketName=""
+Storefront_Gallery_AmazonS3__Region=""
 Storefront_Gallery_JWT__Issuer="http://api.example/"
 Storefront_Gallery_JWT__Audience="http://client.example/"
 Storefront_Gallery_JWT__Secret=""
