@@ -1,5 +1,6 @@
 * [[Home]]
 * [[Basic concepts]]
+* [[Events]]
 * [[Requirements]]
 * [[Configuration]]
 * [[Debug locally]]
