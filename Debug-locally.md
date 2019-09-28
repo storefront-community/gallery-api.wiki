@@ -3,7 +3,7 @@
 Before you start:
 
 - Install [.NET Core SDK](https://dotnet.microsoft.com/)
-- Install required OS dependency `sudo apt-get install libgdiplus`
+- Install Linux OS dependency `sudo apt-get install libgdiplus`
 - Install [VS Code](https://code.visualstudio.com/) (or your preferred editor)
 
 ### Configuration file
