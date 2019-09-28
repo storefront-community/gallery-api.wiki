@@ -45,7 +45,7 @@ Create a configuration file `appsettings.json` at project root directory .
 
 ### Environment file
 
-Use an environment configuration file (e.g. `gallery-api.conf`) if you are running the API in a Docker container or as a service on Linux using `systemd`. This is also the same key-value pair that you can use as environment variables on Windows.
+Use an environment configuration file (e.g. `gallery-api.conf`) if you are running the API in a Docker container or as a service on Linux. This is also the same key-value pair that you can use as environment variables on Windows.
 
 ```bash
 StorefrontCommunity_Gallery__AllowedHosts="*"
