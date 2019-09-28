@@ -1,7 +1,6 @@
 ## Gallery API
 
-The Gallery API is a microservice for optimizing, storing and serving images over the Internet.
-These images may appear in a few different sizes.
+The Gallery API is a microservice for optimizing, storing and serving images over the Internet. These images may appear in a few different sizes.
 
 ### Image display
 
