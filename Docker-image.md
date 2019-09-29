@@ -25,5 +25,11 @@ StorefrontCommunity_Gallery_Sentry_Logging__MinimumBreadcrumbLevel="Warning"
 Replace the word `VERSION` with the desired version and run the command to start the container.
 
 ```bash
-docker container run -p 5020:80 storefront.community/api/gallery:VERSION --env-file /path/to/gallery-api.conf
+docker container run -d \
+    --name gallery-api \
+    --hostname gallery-api \
+    --restart=always \
+    -p 5020:80 \
+    --env-file /path/to/gallery-api.conf \
+    storefront.community/api/gallery:VERSION
 ```
