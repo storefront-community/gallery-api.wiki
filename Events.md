@@ -1,6 +1,6 @@
 ### Events consumed/produced through message broker
 
-Gallery API produces this events:
+Gallery API produces these events:
 
 - `gallery.image.created`: Each created image (standard, cover and thumbnail) will trigger this event.
 - `gallery.image.deleted`: Each deleted image (standard, cover and thumbnail) will trigger this event.
