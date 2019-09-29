@@ -33,7 +33,7 @@ See the following example and make the appropriate changes to match your use cas
   "RabbitMQ": {
     "Host": "amqp://user:pass@hostname:port/vhost",
     "Exchange": "storefront-community.exchange",
-    "Queue": "gallery.queue",
+    "Queue": "gallery-api.queue",
   },
   "Sentry": {
     "Dsn": "https://public-key@sentry.io/project-id",
