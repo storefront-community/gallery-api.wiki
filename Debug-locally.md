@@ -15,15 +15,15 @@ See the following example and make the appropriate changes to match your use cas
 {
   "AllowedHosts": "*",
   "AmazonS3": {
-    "AccessKeyId": "",
-    "SecretAccessKey": "",
-    "BucketName": "",
-    "Region": ""
+    "AccessKeyId": "IAM-Programmatic-Access-Key-ID",
+    "SecretAccessKey": "IAM-Programmatic-Secret-Access-Key",
+    "BucketName": "Bucket-Name",
+    "Region": "Bucket-Region"
   },
   "JWT": {
     "Issuer": "http://api.example/",
     "Audience": "http://client.example/",
-    "Secret": ""
+    "Secret": "Strong-Secret"
   },
   "Logging": {
     "LogLevel": {
@@ -36,7 +36,7 @@ See the following example and make the appropriate changes to match your use cas
     "Queue": "gallery.queue",
   },
   "Sentry": {
-    "Dsn": "",
+    "Dsn": "https://public-key@sentry.io/project-id",
     "IncludeRequestPayload": true,
     "IncludeActivityData": true,
     "Logging": {
