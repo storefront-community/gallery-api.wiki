@@ -18,7 +18,7 @@ docker container run -d \
   -e ASPNETCORE_Logging_LogLevel__Default="Warning" \
   -e ASPNETCORE_RabbitMQ__Host="amqp://user:pass@hostname:port/vhost" \
   -e ASPNETCORE_RabbitMQ__Exchange="storefront-community.exchange" \
-  -e ASPNETCORE_RabbitMQ__Queue="gallery.queue" \
+  -e ASPNETCORE_RabbitMQ__Queue="gallery-api.queue" \
   -e ASPNETCORE_Sentry__Dsn="https://public-key@sentry.io/project-id" \
   -e ASPNETCORE_Sentry__IncludeRequestPayload="true" \
   -e ASPNETCORE_Sentry__IncludeActivityData="true" \
