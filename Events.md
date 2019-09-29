@@ -7,5 +7,5 @@ Gallery API responds to these [Menu API](https://github.com/storefront-community
 
 Gallery API produces this events:
 
-- `image.created`: Each created image (standard, cover and thumbnail) will trigger this event.
-- `image.deleted`: Each deleted image (standard, cover and thumbnail) will trigger this event.
+- `gallery.image.created`: Each created image (standard, cover and thumbnail) will trigger this event.
+- `gallery.image.deleted`: Each deleted image (standard, cover and thumbnail) will trigger this event.
