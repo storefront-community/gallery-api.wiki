@@ -6,7 +6,7 @@ Replace the word `VERSION` with the desired version of the Docker image and make
 docker container run -d \
     --name gallery-api \
     --hostname gallery-api \
-    -p 5010:80 \
+    -p 5020:80 \
     -e ASPNETCORE_AllowedHosts="*" \
     -e ASPNETCORE_AmazonS3__AccessKeyId="" \
     -e ASPNETCORE_AmazonS3__SecretAccessKey="" \
