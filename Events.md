@@ -1,4 +1,4 @@
-### Events consumed/produced on message broker
+### Events consumed/produced through message broker
 
 Gallery API responds to these [Menu API](https://github.com/storefront-community/menu-api/wiki/Events) events:
 
