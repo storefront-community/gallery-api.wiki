@@ -9,7 +9,7 @@ docker container run -d \
   -p 5020:80 \
   -e ASPNETCORE_AllowedHosts="*" \
   -e ASPNETCORE_AmazonS3__AccessKeyId="IAM-Programmatic-Access-Key-ID" \
-  -e ASPNETCORE_AmazonS3__SecretAccessKey="IAM-Programmatic-Secret-Access-Key-" \
+  -e ASPNETCORE_AmazonS3__SecretAccessKey="IAM-Programmatic-Secret-Access-Key" \
   -e ASPNETCORE_AmazonS3__BucketName="Bucket-Name" \
   -e ASPNETCORE_AmazonS3__Region="Bucket-Region" \
   -e ASPNETCORE_JWT__Issuer="http://api.example/" \
