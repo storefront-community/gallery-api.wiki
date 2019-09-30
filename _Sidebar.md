@@ -2,5 +2,5 @@
 * [[Basic concepts]]
 * [[Events]]
 * [[Requirements]]
-* [[Debug locally]]
 * [[Docker image]]
+* [[Debug locally]]
