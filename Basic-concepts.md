@@ -31,7 +31,7 @@ The API only supports images in JPG or PNG format. Any other type will be reject
 
 ### Image filename
 
-The filename is composed by the combination of image ID, gallery name and display: `{image}.{gallery}.{display}.jpg`.
+The filename is composed by the combination of image ID, gallery name and display mode: `{image}.{gallery}.{display}.jpg`.
 
 For example:
 
